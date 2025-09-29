@@ -83,7 +83,7 @@ function App() {
   return (
     <>
       <header>
-        <nav>
+        <nav id="home">
           <img src={logo} alt="" />
           <ul>
             <li>
@@ -91,7 +91,7 @@ function App() {
             </li>
             <li>
               <select onChange={handleChange}>
-                <option value="menu">Menu</option>
+                <option value="#menu">Menu</option>
                 <option value="#favorites">Favorites</option>
                 <option value="#dishes">Dishes</option>
                 <option value="#testimonials">Testimonials</option>
@@ -129,7 +129,7 @@ function App() {
             </button>
           </form>
         </nav>
-        <nav style={{ marginBottom: "255px" }} className="text">
+        <nav id="about" style={{ marginBottom: "255px" }} className="text">
           <div className="text-left">
             <h1>
               Dive into Delights Of Delectable <span>Food</span>
@@ -281,6 +281,66 @@ function App() {
           </div>
         </section>
       </main>
+      <footer>
+        <div className="foot-top">
+          <div className="u1">
+            <img src={logo} alt="" />
+            <p>Savor the artistry where every dish is a culinary masterpiece</p>
+          </div>
+          <div className="u2" onChange={handleChange}>
+            <h4>Useful links</h4>
+            <a href="#about">About us</a>
+            <a target="_blank" href="https://www.afisha.uz/ru/calendar">
+              Events
+            </a>
+            <a target="_blank" href="https://uz.wikipedia.org/wiki/Blog">
+              Blogs
+            </a>
+            <a
+              target="_blank"
+              href="https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D1%81%D1%82%D0%BE_%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5_%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B"
+            >
+              FAQ
+            </a>
+          </div>
+          <div onChange={handleChange} className="u3">
+            <h4>Main Menu</h4>
+            <a href="#home">Home</a>
+            <a
+              target="_blank"
+              href="https://lab.marsit.uz/media/term_and_conditions/Offerta%20v1.3/MarsITSchool_oferta_v1.3.pdf"
+            >
+              Offers
+            </a>
+            <a target="_blank" href="#favorites">
+              Menus
+            </a>
+            <a
+              target="_blank"
+              href="https://ru.trip.com/?Allianceid=3983586&SID=24045032&trip_sub1=guo&trip_sub3=D5163146&gad_source=1&gad_campaignid=22974866575&gbraid=0AAAABBSBfAM0MATslgn4ieT0f2Mgf2gi4&gclid=CjwKCAjwuePGBhBZEiwAIGCVS_DadKE8JMbTuMhFWHx2hmMjShVjbYqubmELOpY8wtSiQxPIckUboBoCy3cQAvD_BwE&locale=ru-ru"
+            >
+              Reservation
+            </a>
+          </div>
+          <div onChange={handleChange} className="u4">
+            <h4>Contact Us</h4>
+            <a target="_blank" href="https://mail.google.com/mail/u/0/#inbox">
+              foodialfuruq@gmail.com
+            </a>
+            <a href="tel:+998999559737">+998(99)955-97-37</a>
+            <a href="https://www.instagram.com/">Social media</a>
+          </div>
+        </div>
+        <div className="foot-bottom">
+          <div className="icons">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-youtube"></i>
+          </div>
+          <p>Copyright 2023 Dscode | All rights reserved</p>
+        </div>
+      </footer>
     </>
   );
 }
